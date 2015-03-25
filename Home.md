@@ -1,8 +1,8 @@
-Welcome to the RGraph wiki!
+Welcome to the GraphGem wiki!
 
 This is a complete description of all methods available to the user
 
-Class RGraph
+Class GraphGem
 ***
 def addNode name, content   
 - Creates a new node with given name and content
